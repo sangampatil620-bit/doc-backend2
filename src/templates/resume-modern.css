@@ -1,0 +1,11 @@
+.resume-modern {
+    font-family: "Helvetica", sans-serif;
+    color: #333;
+    border-left: 4px solid #4CAF50;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.resume-modern h3 {
+    color: #4CAF50;
+}

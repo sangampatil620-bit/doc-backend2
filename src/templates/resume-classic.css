@@ -1,0 +1,10 @@
+.resume-classic {
+    font-family: "Times New Roam", serif;
+    border: 2px solid #000;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.resume-classic h3 {
+    text-decoration: underline;
+}

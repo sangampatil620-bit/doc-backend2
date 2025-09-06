@@ -1,0 +1,40 @@
+[debug] [2025-09-05T09:17:27.084Z] ----------------------------------------------------------------------
+[debug] [2025-09-05T09:17:27.093Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Shubham\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only functions
+[debug] [2025-09-05T09:17:27.094Z] CLI Version:   14.15.2
+[debug] [2025-09-05T09:17:27.095Z] Platform:      win32
+[debug] [2025-09-05T09:17:27.095Z] Node Version:  v24.4.1
+[debug] [2025-09-05T09:17:27.095Z] Time:          Fri Sep 05 2025 14:47:27 GMT+0530 (India Standard Time)
+[debug] [2025-09-05T09:17:27.096Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-05T09:17:27.729Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-05T09:17:27.730Z] > authorizing via signed-in user (sangampatil620@gmail.com)
+[debug] [2025-09-05T09:17:27.730Z] [iam] checking project resume-builder-de205 for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]
+[debug] [2025-09-05T09:17:27.734Z] Checked if tokens are valid: true, expires at: 1757065475883
+[debug] [2025-09-05T09:17:27.734Z] Checked if tokens are valid: true, expires at: 1757065475883
+[debug] [2025-09-05T09:17:27.737Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/resume-builder-de205:testIamPermissions [none]
+[debug] [2025-09-05T09:17:27.737Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/resume-builder-de205:testIamPermissions x-goog-quota-user=projects/resume-builder-de205
+[debug] [2025-09-05T09:17:27.738Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/resume-builder-de205:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2025-09-05T09:17:39.414Z] *** [apiv2] error from fetch(https://cloudresourcemanager.googleapis.com/v1/projects/resume-builder-de205:testIamPermissions, {"headers":{},"method":"POST","body":"{\"permissions\":[\"cloudfunctions.functions.create\",\"cloudfunctions.functions.delete\",\"cloudfunctions.functions.get\",\"cloudfunctions.functions.list\",\"cloudfunctions.functions.update\",\"cloudfunctions.operations.get\",\"firebase.projects.get\"]}"}): FetchError: request to https://cloudresourcemanager.googleapis.com/v1/projects/resume-builder-de205:testIamPermissions failed, reason: getaddrinfo ENOTFOUND cloudresourcemanager.googleapis.com
+[debug] [2025-09-05T09:17:39.415Z] [iam] error while checking permissions, command may fail: Failed to make request to https://cloudresourcemanager.googleapis.com/v1/projects/resume-builder-de205:testIamPermissions
+[debug] [2025-09-05T09:17:39.416Z] Checked if tokens are valid: true, expires at: 1757065475883
+[debug] [2025-09-05T09:17:39.416Z] Checked if tokens are valid: true, expires at: 1757065475883
+[debug] [2025-09-05T09:17:39.416Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/resume-builder-de205/serviceAccounts/resume-builder-de205@appspot.gserviceaccount.com:testIamPermissions [none]
+[debug] [2025-09-05T09:17:39.416Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/resume-builder-de205/serviceAccounts/resume-builder-de205@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2025-09-05T09:17:50.853Z] *** [apiv2] error from fetch(https://iam.googleapis.com/v1/projects/resume-builder-de205/serviceAccounts/resume-builder-de205@appspot.gserviceaccount.com:testIamPermissions, {"headers":{},"method":"POST","body":"{\"permissions\":[\"iam.serviceAccounts.actAs\"]}"}): FetchError: request to https://iam.googleapis.com/v1/projects/resume-builder-de205/serviceAccounts/resume-builder-de205@appspot.gserviceaccount.com:testIamPermissions failed, reason: getaddrinfo ENOTFOUND iam.googleapis.com
+[debug] [2025-09-05T09:17:50.854Z] [functions] service account IAM check errored, deploy may fail: Failed to make request to https://iam.googleapis.com/v1/projects/resume-builder-de205/serviceAccounts/resume-builder-de205@appspot.gserviceaccount.com:testIamPermissions {"name":"FirebaseError","children":[],"exit":1,"message":"Failed to make request to https://iam.googleapis.com/v1/projects/resume-builder-de205/serviceAccounts/resume-builder-de205@appspot.gserviceaccount.com:testIamPermissions","original":{"message":"request to https://iam.googleapis.com/v1/projects/resume-builder-de205/serviceAccounts/resume-builder-de205@appspot.gserviceaccount.com:testIamPermissions failed, reason: getaddrinfo ENOTFOUND iam.googleapis.com","type":"system","errno":"ENOTFOUND","code":"ENOTFOUND"},"status":500}
+[info] 
+[info] === Deploying to 'resume-builder-de205'...
+[info] 
+[info] i  deploying functions 
+[info] Running command: npm --prefix "$RESOURCE_DIR" run lint
+[info] +  functions: Finished running predeploy script. 
+[debug] [2025-09-05T09:18:10.723Z] Checked if tokens are valid: true, expires at: 1757065475883
+[debug] [2025-09-05T09:18:10.723Z] Checked if tokens are valid: true, expires at: 1757065475883
+[debug] [2025-09-05T09:18:10.723Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/resume-builder-de205 [none]
+[debug] [2025-09-05T09:18:22.128Z] *** [apiv2] error from fetch(https://cloudresourcemanager.googleapis.com/v1/projects/resume-builder-de205, {"headers":{},"method":"GET"}): FetchError: request to https://cloudresourcemanager.googleapis.com/v1/projects/resume-builder-de205 failed, reason: getaddrinfo ENOTFOUND cloudresourcemanager.googleapis.com
+[debug] [2025-09-05T09:18:27.147Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\Shubham\AppData\Roaming\npm\node_modules\firebase-tools\lib\utils.js:273:49)
+    at listOnTimeout (node:internal/timers:608:17)
+    at process.processTimers (node:internal/timers:543:7)
+[error] 
+[error] Error: An unexpected error has occurred.

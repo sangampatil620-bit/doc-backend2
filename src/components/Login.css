@@ -1,0 +1,106 @@
+/* Background animation */
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* Full-page background */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(-45deg, #6dd5fa, #2980b9, #6dd5fa, #2980b9);
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Login box */
+
+.login-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+
+/* Heading */
+
+.login-container h2 {
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+
+/* Inputs */
+
+.login-container input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+
+/* Buttons */
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: #0056b3;
+}
+
+
+/* Google button */
+
+.google-btn {
+    background-color: #db4437;
+}
+
+.google-btn:hover {
+    background-color: #b8372c;
+}
+
+
+/* Google icon */
+
+.google-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+
+/* Links */
+
+.link {
+    color: #007bff;
+    cursor: pointer;
+    text-decoration: underline;
+}
