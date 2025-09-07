@@ -1,0 +1,40 @@
+import path from "path";
+import express from "express";
+import cors from "cors";
+import dotenv from "dotenv";
+import OpenAI from "openai";
+import dns from "dns";
+dns.setServers(["8.8.8.8", "1.1.1.1"]);
+
+dotenv.config();
+const app = express();
+app.use(cors());
+app.use(express.json());
+app.use(express.static(path.join(process.cwd(), "build")));
+// ✅ OpenAI Client
+const client = new OpenAI({
+    apiKey: process.env.Op, // put key inside .env file
+});
+app.get("*", (req, res) => {
+    res.sendFile(path.join(process.cwd(), "build", "index.html"));
+});
+
+// ✅ Test Route
+app.post("/generate", async(req, res) => {
+    try {
+        const { prompt } = req.body;
+
+        const response = await client.chat.completions.create({
+            model: "gpt-4o-mini", // you can also use "gpt-4o" or "gpt-3.5-turbo"
+            messages: [{ role: "user", content: prompt }],
+        });
+
+        res.json({ result: response.choices[0].message.content });
+    } catch (err) {
+        console.error("❌ Error generating document:", err);
+        res.status(500).json({ error: "AI failed to generate document" });
+    }
+});
+
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => console.log(`✅ Backend running on port ${PORT}`));
