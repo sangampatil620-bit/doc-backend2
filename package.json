@@ -1,13 +1,14 @@
 {
     "name": "doc-generator",
     "version": "1.0.0",
-    "main": "main.js",
+    "main": "server.js",
     "private": true,
     "description": "Smart Docs - AI Document generator",
     "dependencies": {
         "concurrency": "^0.1.4",
         "electron": "^38.0.0",
         "firebase": "^12.1.0",
+        "jspdf": "^3.0.2",
         "react": "^18.3.1",
         "react-dom": "^18.3.1",
         "react-router-dom": "^6.30.1",
@@ -43,5 +44,8 @@
             "last 1 firefox version",
             "last 1 safari version"
         ]
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.10"
     }
 }

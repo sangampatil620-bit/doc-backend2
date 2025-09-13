@@ -8,7 +8,7 @@ import MyDocuments from "./components/MyDocuments"; // ✨ Page for listing save
 import ResumeEditor from "./components/ResumeEditor";
 import { auth } from "./firebase";
 
-const App = () => {
+function App() {
     const [user, setUser] = useState(null);
     const [loading, setLoading] = useState(true); // To avoid flicker
 
@@ -36,6 +36,9 @@ const App = () => {
         /> <
         Route path = "/my-docs"
         element = { user ? < MyDocuments / > : < Navigate to = "/login" / > }
+        /> <
+        Route path = "/resume"
+        element = { user ? < ResumeEditor / > : < Navigate to = "/login" / > }
         />
 
         { /* Public Routes */ } <
@@ -46,14 +49,6 @@ const App = () => {
         element = { < Signup / > }
         />
 
-        { /* Public Routes */ } <
-        Route path = "/editor"
-        element = { < DocumentEditor / > }
-        /> <
-        Route path = "/resume"
-        element = { < ResumeEditor / > }
-        />
-
         { /* Catch all unknown routes */ } <
         Route path = "*"
         element = { < Navigate to = "/" / > }
@@ -61,6 +56,6 @@ const App = () => {
         /Routes> <
         /Router>
     );
-};
+}
 
 export default App;

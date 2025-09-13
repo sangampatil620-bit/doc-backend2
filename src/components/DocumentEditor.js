@@ -1,6 +1,7 @@
 // src/components/DocumentEditor.js
 import React, { useState } from "react";
 
+
 export default function DocumentEditor() {
     const [title, setTitle] = useState("");
     const [content, setContent] = useState("");
@@ -29,7 +30,7 @@ export default function DocumentEditor() {
         setLoading(true);
 
         try {
-            const res = await fetch("https://doc-backend-3.onrender.com", {
+            const res = await fetch("https://doc-backend-3.onrender.com/generate", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ prompt }),
